@@ -65,7 +65,7 @@ passam e os testes e o typecheck estão verdes.
 
 ## M8 — Persistência e mobile
 - Salvamento em IndexedDB com versão de schema e migração.
-- Empacotar com Capacitor (Android primeiro).
+- Empacotar com Capacitor (Android primeiro). appName "Razão", appId `com.lkarolinecarvalho.razao` (ADR-0012).
 - **Aceite:** fechar e reabrir o app mantém o progresso; o build Android roda num aparelho.
 
 ## Depois da v1

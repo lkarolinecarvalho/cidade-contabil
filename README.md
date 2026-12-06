@@ -1,9 +1,13 @@
-# Cidade Contábil
+# Razão
 
 Jogo mobile, em tela retrato, para aprender Contabilidade administrando uma empresa
 numa cidade viva. Cada operação comercial gera um fato contábil. O jogador vê o
 efeito no patrimônio, responde afirmativas Certo/Errado no estilo de banca e monta
 os lançamentos.
+
+**Razão · um jogo em exercício.** Faz parte da coleção **Em Exercício**, jogos de
+aprendizagem para concurseiros ("Estude dentro do cargo."). Antes se chamava "Cidade
+Contábil". Veja [docs/marca.md](docs/marca.md).
 
 **Público:** concurseiros (principal) e estudantes de Ciências Contábeis.
 
@@ -26,13 +30,14 @@ Progresso e modo banca. A campanha "Chapa da Praça" (uma hamburgueria, em 6 cap
 | [docs/modelo-de-conteudo.md](docs/modelo-de-conteudo.md) | Formato de missões e afirmativas |
 | [docs/arquitetura.md](docs/arquitetura.md) | Camadas, fluxo de dados e estado |
 | [docs/roadmap.md](docs/roadmap.md) | Marcos M0–M8 com critérios de aceite |
+| [docs/marca.md](docs/marca.md) | Marca: Razão, na coleção Em Exercício |
 | [docs/adr/](docs/adr/) | Decisões de arquitetura e de domínio |
 | [docs/referencias/](docs/referencias/) | Conceito original, história da campanha, mockups e deck Anki (referência, não especificação) |
 
 ## Estrutura
 
 ```
-cidade-contabil/
+cidade-contabil/        # pasta do repositório (nome antigo, mantido por ora)
 ├── apps/game/          # Vite + React (UI) + Phaser (mapa) + Capacitor
 ├── packages/ledger/    # motor contábil puro em TypeScript
 ├── packages/content/   # schemas zod + missões e afirmativas em JSON

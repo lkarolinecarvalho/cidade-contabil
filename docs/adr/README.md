@@ -16,3 +16,4 @@ Consequências. Uma decisão só muda com um novo ADR que substitui o anterior.
 | [0009](0009-biome.md) | Biome como linter e formatter |
 | [0010](0010-hamburgueria-limitada.md) | A empresa é uma hamburgueria, sociedade limitada; campanha em 6 capítulos (capítulos alterados pelo 0011) |
 | [0011](0011-progressao-pedagogica.md) | Progressão pedagógica: conceitos apresentados antes, fase sem tributos e campanha em 8 capítulos |
+| [0012](0012-marca-razao-em-exercicio.md) | Marca: o jogo se chama Razão, na coleção Em Exercício |

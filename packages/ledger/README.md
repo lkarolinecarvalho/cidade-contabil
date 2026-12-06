@@ -1,4 +1,4 @@
-# @cidade/ledger
+# @razao/ledger
 
 Motor contábil puro em TypeScript: plano de contas, lançamentos, razão, estoque com
 custo médio, tributos (ICMS, IPI, PIS/COFINS cumulativo), apuração do ICMS, depreciação,
@@ -13,7 +13,7 @@ balancete, DRE e Balanço Patrimonial.
 ## Uso
 
 ```ts
-import { aplicar, balanco, criarEmpresa, dre, preverLancamentos } from "@cidade/ledger";
+import { aplicar, balanco, criarEmpresa, dre, preverLancamentos } from "@razao/ledger";
 
 const dia = (d: number) => ({ ano: 1, mes: 1, dia: d });
 let estado = criarEmpresa();

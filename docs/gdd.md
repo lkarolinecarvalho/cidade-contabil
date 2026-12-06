@@ -1,4 +1,4 @@
-# GDD — Cidade Contábil (v1.1)
+# GDD — Razão (v1.1)
 
 Versão refinada do [conceito original](referencias/conceito-original.md), com as
 decisões tomadas antes do início do desenvolvimento.

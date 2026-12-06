@@ -1,4 +1,4 @@
-# @cidade/game
+# @razao/game
 
 App do jogo: Vite + React (HUD e painéis) + Phaser (mapa), empacotado com Capacitor.
 

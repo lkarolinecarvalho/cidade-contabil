@@ -1,4 +1,4 @@
-# @cidade/content
+# @razao/content
 
 Schemas zod e dados do jogo: missões, afirmativas, conceitos, NPCs, produtos e
 estabelecimentos.
@@ -6,7 +6,7 @@ estabelecimentos.
 - Formato e regras de validação em
   [`docs/modelo-de-conteudo.md`](../../docs/modelo-de-conteudo.md).
 - Todo dado é validado nos testes; conteúdo inválido quebra o CI.
-- Depende de `@cidade/ledger` para a lista de regras e para os tipos das operações.
+- Depende de `@razao/ledger` para a lista de regras e para os tipos das operações.
 
 ## Dados (`data/`)
 
@@ -22,7 +22,7 @@ estabelecimentos.
 ## Uso
 
 ```ts
-import { carregarConteudoDoJogo, paraOperacaoDoMotor } from "@cidade/content";
+import { carregarConteudoDoJogo, paraOperacaoDoMotor } from "@razao/content";
 
 const conteudo = carregarConteudoDoJogo(); // lança ErroDeConteudo se algo estiver errado
 const [missao] = conteudo.missoes;         // já em ordem de jogo

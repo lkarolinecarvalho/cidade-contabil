@@ -1,9 +1,14 @@
-# CLAUDE.md — Cidade Contábil
+# CLAUDE.md — Razão
 
 Jogo mobile (tela em **retrato**) para aprender Contabilidade em uma cidade viva.
 Público: **concurseiros** (principal) e estudantes de Ciências Contábeis.
 O jogador administra uma empresa, faz operações e responde afirmativas Certo/Errado
 no estilo de banca. A contabilidade é a própria mecânica do jogo.
+
+**Marca:** Razão faz parte da coleção **Em Exercício** ("Razão · um jogo em exercício").
+O antigo nome era "Cidade Contábil". O jogo irmão é o **Distrito 01** (Direito Penal).
+Nome do produto ≠ mundo do jogo: a cidade do mapa continua "cidade". Ver `docs/marca.md`
+e ADR-0012.
 
 ## Leia antes de qualquer tarefa
 
@@ -74,8 +79,8 @@ Requer Node ≥ 22.12 (`.nvmrc`) e pnpm via Corepack (`corepack enable`). Rode n
 | `pnpm format` | Biome: aplica formatação e correções seguras |
 | `pnpm build` | build de produção do app em `apps/game/dist` |
 
-Em um pacote só: `pnpm --filter @cidade/ledger test` (ou `@cidade/content`, `@cidade/game`).
-Modo watch: `pnpm --filter @cidade/ledger exec vitest`.
+Em um pacote só: `pnpm --filter @razao/ledger test` (ou `@razao/content`, `@razao/game`).
+Modo watch: `pnpm --filter @razao/ledger exec vitest`.
 
 As versões das dependências ficam no `catalog` de `pnpm-workspace.yaml`. O CI
 (`.github/workflows/ci.yml`) roda lint, typecheck, test e build.
