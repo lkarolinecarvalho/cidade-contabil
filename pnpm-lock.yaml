@@ -217,15 +217,15 @@ importers:
 
   apps/game:
     dependencies:
-      '@cidade/content':
-        specifier: workspace:*
-        version: link:../../packages/content
-      '@cidade/ledger':
-        specifier: workspace:*
-        version: link:../../packages/ledger
       '@fontsource-variable/nunito':
         specifier: 'catalog:'
         version: 5.3.0
+      '@razao/content':
+        specifier: workspace:*
+        version: link:../../packages/content
+      '@razao/ledger':
+        specifier: workspace:*
+        version: link:../../packages/ledger
       phaser:
         specifier: 'catalog:'
         version: 4.2.1
@@ -260,7 +260,7 @@ importers:
 
   packages/content:
     dependencies:
-      '@cidade/ledger':
+      '@razao/ledger':
         specifier: workspace:*
         version: link:../ledger
       zod:

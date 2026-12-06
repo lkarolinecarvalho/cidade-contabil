@@ -1,4 +1,4 @@
-import { type Afirmativa, carregarConteudoDoJogo } from "@cidade/content";
+import { type Afirmativa, carregarConteudoDoJogo } from "@razao/content";
 import { describe, expect, it } from "vitest";
 import {
   LIMITE_NA_REVISAO,

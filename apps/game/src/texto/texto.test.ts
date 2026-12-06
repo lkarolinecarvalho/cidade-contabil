@@ -1,4 +1,4 @@
-import { carregarConteudoDoJogo } from "@cidade/content";
+import { carregarConteudoDoJogo } from "@razao/content";
 import { describe, expect, it } from "vitest";
 import { preencherAfirmativa } from "./afirmativas";
 import { formatarCentavos, formatarReais } from "./dinheiro";

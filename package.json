@@ -1,5 +1,5 @@
 {
-  "name": "cidade-contabil",
+  "name": "razao",
   "private": true,
   "type": "module",
   "packageManager": "pnpm@12.18.0",
@@ -7,8 +7,8 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "dev": "pnpm --filter @cidade/game dev",
-    "build": "pnpm --filter @cidade/game build",
+    "dev": "pnpm --filter @razao/game dev",
+    "build": "pnpm --filter @razao/game build",
     "test": "pnpm -r test",
     "typecheck": "pnpm -r typecheck",
     "lint": "biome check .",

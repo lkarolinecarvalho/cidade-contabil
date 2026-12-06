@@ -1,4 +1,4 @@
-import type { Centavos } from "@cidade/ledger";
+import type { Centavos } from "@razao/ledger";
 
 /** Centavos → "1.234,56". A formatação em reais acontece só na UI (ADR-0006). */
 export function formatarCentavos(centavos: Centavos): string {

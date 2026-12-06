@@ -1,5 +1,5 @@
-import type { Missao } from "@cidade/content";
-import type { DataJogo } from "@cidade/ledger";
+import type { Missao } from "@razao/content";
+import type { DataJogo } from "@razao/ledger";
 import { DIAS_NO_MES } from "../state/calendario";
 import { missaoDisponivelHoje, proximaMissao } from "../state/jogo";
 import { conteudo, useJogo } from "../state/store";

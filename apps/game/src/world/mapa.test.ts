@@ -1,4 +1,4 @@
-import { carregarConteudoDoJogo } from "@cidade/content";
+import { carregarConteudoDoJogo } from "@razao/content";
 import { describe, expect, it } from "vitest";
 import { ENFEITES_DO_MAPA } from "./enfeites";
 import {

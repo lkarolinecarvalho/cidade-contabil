@@ -1,4 +1,4 @@
-import type { Afirmativa, Missao } from "@cidade/content";
+import type { Afirmativa, Missao } from "@razao/content";
 import { compararPrioridade, conceitoVencido } from "../state/estudo";
 import type { EstadoDoJogo } from "../state/jogo";
 

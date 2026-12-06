@@ -1,4 +1,4 @@
-import { REGRAS } from "@cidade/ledger";
+import { REGRAS } from "@razao/ledger";
 import { z } from "zod";
 
 /** Formato dos dados em `packages/content/data` (docs/modelo-de-conteudo.md). */

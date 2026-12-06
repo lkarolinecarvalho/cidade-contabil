@@ -1,4 +1,4 @@
-import type { Conta, PlanoDeContas } from "@cidade/ledger";
+import type { Conta, PlanoDeContas } from "@razao/ledger";
 import { classificacaoDoGrupo } from "./efeito";
 
 /**

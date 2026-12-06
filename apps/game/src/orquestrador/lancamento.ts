@@ -1,4 +1,4 @@
-import type { Missao } from "@cidade/content";
+import type { Missao } from "@razao/content";
 import {
   balanco,
   type Centavos,
@@ -17,7 +17,7 @@ import {
   saldos,
   simularLancamentoInformado,
   tipoDoItem,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import { formatarReais, lerReais } from "../texto/dinheiro";
 
 /** Os 4 níveis de ajuda no lançamento (GDD, seção 9). */

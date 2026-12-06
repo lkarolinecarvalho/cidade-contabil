@@ -1,5 +1,5 @@
-import { carregarConteudoDoJogo } from "@cidade/content";
-import { balancete, ErroDeOperacao } from "@cidade/ledger";
+import { carregarConteudoDoJogo } from "@razao/content";
+import { balancete, ErroDeOperacao } from "@razao/ledger";
 import { describe, expect, it } from "vitest";
 import {
   CARTEIRA_INICIAL,

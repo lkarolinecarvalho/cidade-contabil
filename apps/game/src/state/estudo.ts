@@ -1,4 +1,4 @@
-import type { DataJogo } from "@cidade/ledger";
+import type { DataJogo } from "@razao/ledger";
 import { compararDatas, somarDias } from "./calendario";
 
 /**

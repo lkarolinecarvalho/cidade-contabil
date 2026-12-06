@@ -1,4 +1,4 @@
-import { carregarConteudoDoJogo } from "@cidade/content";
+import { carregarConteudoDoJogo } from "@razao/content";
 import { describe, expect, it } from "vitest";
 import { desenharBoneco, desenharRetrato } from "./bonecos";
 import { desenharChao, desenharEnfeite, ENFEITES, type PlantaDoChao } from "./cenario";

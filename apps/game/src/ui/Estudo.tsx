@@ -1,4 +1,4 @@
-import type { Afirmativa } from "@cidade/content";
+import type { Afirmativa } from "@razao/content";
 import { useState } from "react";
 import { selecionarParaRevisao } from "../orquestrador/afirmativas";
 import { falar, NARRACAO_DISPONIVEL, VELOCIDADES } from "../som/narracao";

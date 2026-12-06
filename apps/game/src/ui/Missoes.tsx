@@ -1,4 +1,4 @@
-import type { Missao } from "@cidade/content";
+import type { Missao } from "@razao/content";
 import { proximaMissao } from "../state/jogo";
 import { conteudo, useJogo } from "../state/store";
 import { IconeCerto } from "./icones";

@@ -1,4 +1,4 @@
-import type { Centavos, DataJogo } from "@cidade/ledger";
+import type { Centavos, DataJogo } from "@razao/ledger";
 import { useState } from "react";
 import { formatarReais } from "../texto/dinheiro";
 import { IconeEngrenagem, IconeEstrela, IconeSeta, Retrato } from "./icones";

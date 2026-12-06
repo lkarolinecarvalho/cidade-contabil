@@ -1,5 +1,5 @@
-import type { Afirmativa } from "@cidade/content";
-import type { ValoresCalculados } from "@cidade/ledger";
+import type { Afirmativa } from "@razao/content";
+import type { ValoresCalculados } from "@razao/ledger";
 import { formatarCentavos } from "./dinheiro";
 
 export interface TextoDaAfirmativa {

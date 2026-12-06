@@ -1,5 +1,5 @@
-import { carregarConteudoDoJogo, type Missao, paraOperacaoDoMotor } from "@cidade/content";
-import type { Operacao, Partida } from "@cidade/ledger";
+import { carregarConteudoDoJogo, type Missao, paraOperacaoDoMotor } from "@razao/content";
+import type { Operacao, Partida } from "@razao/ledger";
 import { describe, expect, it } from "vitest";
 import {
   type EstadoDoJogo,

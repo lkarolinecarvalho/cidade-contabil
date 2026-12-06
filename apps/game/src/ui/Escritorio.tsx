@@ -1,4 +1,4 @@
-import type { Tema } from "@cidade/content";
+import type { Tema } from "@razao/content";
 import { useMemo, useState } from "react";
 import { contasComMovimento, diario, planoPorGrupo, razaoDaConta } from "../orquestrador/consulta";
 import {

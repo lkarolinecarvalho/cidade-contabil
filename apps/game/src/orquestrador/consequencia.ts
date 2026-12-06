@@ -4,7 +4,7 @@ import {
   preverLancamentos,
   saldos,
   type ValoresCalculados,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import { classificacaoDaConta } from "./efeito";
 
 /** Saldo de uma conta antes e depois da missão. */

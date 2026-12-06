@@ -5,7 +5,7 @@ import {
   type OperacaoDeMissao,
   paraOperacaoDoMotor,
   parteDoAcionista,
-} from "@cidade/content";
+} from "@razao/content";
 import {
   CATALOGO_DA_HAMBURGUERIA,
   type Centavos,
@@ -16,7 +16,7 @@ import {
   type Operacao,
   preverLancamentos,
   saldos,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import {
   ACOES_POR_DIA,
   baixarTitulos,

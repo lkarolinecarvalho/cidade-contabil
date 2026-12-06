@@ -1,4 +1,4 @@
-import { balanco, dre } from "@cidade/ledger";
+import { balanco, dre } from "@razao/ledger";
 import { DIAS_NO_MES } from "../state/calendario";
 import { useJogo } from "../state/store";
 import { formatarReais } from "../texto/dinheiro";

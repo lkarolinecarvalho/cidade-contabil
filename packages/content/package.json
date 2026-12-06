@@ -1,5 +1,5 @@
 {
-  "name": "@cidade/content",
+  "name": "@razao/content",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@cidade/ledger": "workspace:*",
+    "@razao/ledger": "workspace:*",
     "zod": "catalog:"
   },
   "devDependencies": {

@@ -5,7 +5,7 @@ import type {
   GrupoConta,
   Lancamento,
   PlanoDeContas,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 
 export type Direcao = "aumenta" | "diminui";
 

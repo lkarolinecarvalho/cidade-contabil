@@ -1,4 +1,4 @@
-import type { Tema } from "@cidade/content";
+import type { Tema } from "@razao/content";
 import { type ReactNode, useEffect, useState, useSyncExternalStore } from "react";
 import { assinarLeitura, calar, falar, podeFalar, textoEmLeitura } from "../som/narracao";
 import { tocar } from "../som/sons";

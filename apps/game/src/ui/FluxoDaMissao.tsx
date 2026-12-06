@@ -1,4 +1,4 @@
-import { type Missao, type Proposta, paraOperacaoDoMotor } from "@cidade/content";
+import { type Missao, type Proposta, paraOperacaoDoMotor } from "@razao/content";
 import {
   ErroDeOperacao,
   type EstadoContabil,
@@ -6,7 +6,7 @@ import {
   type Operacao,
   type Partida,
   preverLancamentos,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import { useMemo, useState } from "react";
 import { selecionarAfirmativas } from "../orquestrador/afirmativas";
 import { compararCompras, oQueMudou } from "../orquestrador/consequencia";

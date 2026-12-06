@@ -1,4 +1,4 @@
-import { type IdRegra, NOTAS_DIDATICAS } from "@cidade/ledger";
+import { type IdRegra, NOTAS_DIDATICAS } from "@razao/ledger";
 import { textoDaRegra } from "../texto/regras";
 
 /**

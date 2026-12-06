@@ -1,5 +1,5 @@
-import type { Afirmativa } from "@cidade/content";
-import type { ValoresCalculados } from "@cidade/ledger";
+import type { Afirmativa } from "@razao/content";
+import type { ValoresCalculados } from "@razao/ledger";
 import { useState } from "react";
 import { tocar } from "../som/sons";
 import { PONTOS_POR_AFIRMATIVA, type Resposta, resultadoDaResposta } from "../state/jogo";

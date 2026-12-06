@@ -1,4 +1,4 @@
-import type { Missao } from "@cidade/content";
+import type { Missao } from "@razao/content";
 import { type ReactNode, useState } from "react";
 import {
   ACOES_POR_DIA,

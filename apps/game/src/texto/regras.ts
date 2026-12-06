@@ -1,4 +1,4 @@
-import type { IdRegra } from "@cidade/ledger";
+import type { IdRegra } from "@razao/ledger";
 import documento from "../../../../docs/regras-contabeis.md?raw";
 
 /**

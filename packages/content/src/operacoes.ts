@@ -1,4 +1,4 @@
-import type { MeioDePagamento, MesJogo, Operacao } from "@cidade/ledger";
+import type { MeioDePagamento, MesJogo, Operacao } from "@razao/ledger";
 import { type OperacaoDeMissao, TOTAL_EM_PONTOS_BASE } from "./schemas";
 
 export interface ContextoDaOperacao {

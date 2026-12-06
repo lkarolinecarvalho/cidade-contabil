@@ -1,5 +1,5 @@
 {
-  "name": "@cidade/game",
+  "name": "@razao/game",
   "version": "0.0.0",
   "private": true,
   "type": "module",
@@ -11,9 +11,9 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@cidade/content": "workspace:*",
-    "@cidade/ledger": "workspace:*",
     "@fontsource-variable/nunito": "catalog:",
+    "@razao/content": "workspace:*",
+    "@razao/ledger": "workspace:*",
     "phaser": "catalog:",
     "react": "catalog:",
     "react-dom": "catalog:",

@@ -7,7 +7,7 @@ import {
   type GrupoConta,
   type Lado,
   saldos,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import { classificacaoDoGrupo, ehContaRedutora } from "./efeito";
 
 /** Consulta do Escritório: Plano de Contas, Diário e Razão, lidos do razão da empresa. */

@@ -1,4 +1,4 @@
-import type { Centavos, DataJogo, MesJogo } from "@cidade/ledger";
+import type { Centavos, DataJogo, MesJogo } from "@razao/ledger";
 
 /** Todo mês do jogo tem 30 dias (parâmetro de balanceamento). */
 export const DIAS_NO_MES = 30;

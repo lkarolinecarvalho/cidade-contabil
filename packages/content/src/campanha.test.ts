@@ -7,7 +7,7 @@ import {
   type DataJogo,
   dre,
   type EstadoContabil,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import { describe, expect, it } from "vitest";
 import {
   ACIONISTA_AVATAR,

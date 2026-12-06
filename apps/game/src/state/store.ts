@@ -1,4 +1,4 @@
-import { type Afirmativa, carregarConteudoDoJogo, type Missao } from "@cidade/content";
+import { type Afirmativa, carregarConteudoDoJogo, type Missao } from "@razao/content";
 import { useStore } from "zustand";
 import { createStore } from "zustand/vanilla";
 import { definirVelocidade, type Velocidade } from "../som/narracao";

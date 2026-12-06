@@ -1,4 +1,4 @@
-import { carregarConteudoDoJogo, type Missao, paraOperacaoDoMotor } from "@cidade/content";
+import { carregarConteudoDoJogo, type Missao, paraOperacaoDoMotor } from "@razao/content";
 import {
   balanco,
   dre,
@@ -6,7 +6,7 @@ import {
   type Partida,
   preverLancamentos,
   REGRAS,
-} from "@cidade/ledger";
+} from "@razao/ledger";
 import { describe, expect, it } from "vitest";
 import {
   concluirMissao,

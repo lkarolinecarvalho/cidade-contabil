@@ -1,5 +1,5 @@
-import { carregarConteudoDoJogo } from "@cidade/content";
-import { balanco, dre, ErroDeOperacao } from "@cidade/ledger";
+import { carregarConteudoDoJogo } from "@razao/content";
+import { balanco, dre, ErroDeOperacao } from "@razao/ledger";
 import { describe, expect, it } from "vitest";
 import {
   ACOES_POR_DIA,

@@ -1,4 +1,4 @@
-import type { GrupoConta, Lado, Partida, SituacaoDaLinha } from "@cidade/ledger";
+import type { GrupoConta, Lado, Partida, SituacaoDaLinha } from "@razao/ledger";
 import { useState } from "react";
 import {
   type Ajuda,
