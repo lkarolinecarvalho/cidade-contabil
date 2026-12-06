@@ -64,8 +64,8 @@ export function Abertura({
     return (
       <div className="abertura abertura-titulo">
         <div className="abertura-marca">
-          <p>Cidade</p>
-          <h1>Contábil</h1>
+          <h1>Razão</h1>
+          <p>um jogo em exercício</p>
           <span>Aprenda contabilidade abrindo a sua hamburgueria</span>
         </div>
         <button type="button" className="botao-principal" onClick={() => setIndice(0)}>

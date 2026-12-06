@@ -2416,21 +2416,22 @@ span.linha-valor {
   animation: decisao-entra 0.5s ease-out;
 }
 
-.abertura-marca p {
-  margin: 0;
-  font-size: 1.5rem;
-  font-weight: 900;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--verde);
-}
-
 .abertura-marca h1 {
-  margin: 2px 0 10px;
+  margin: 0 0 4px;
   font-size: 3.5rem;
   font-weight: 900;
   color: var(--contorno);
   text-shadow: 0 3px 0 rgb(74 55 40 / 18%);
+}
+
+/* Endosso da marca-mãe: sempre em minúsculas (docs/marca.md). */
+.abertura-marca p {
+  margin: 0 0 12px;
+  line-height: 1.2;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--verde);
 }
 
 .abertura-marca span {

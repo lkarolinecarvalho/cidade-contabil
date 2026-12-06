@@ -149,7 +149,9 @@ describe("Abertura", () => {
 
   it("começa pela tela de título, sem a história", () => {
     const html = abertura(null);
-    expect(html).toContain("Contábil");
+    expect(html).toContain("Razão");
+    expect(html).toContain("um jogo em exercício");
+    expect(html).not.toContain("Contábil");
     expect(html).toContain("Começar");
     expect(html).not.toContain("Pular");
   });
